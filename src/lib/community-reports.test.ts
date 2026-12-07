@@ -170,5 +170,5 @@ test("public map adapter keeps community identity separate from Bluesky and veri
       created_at: "2026-11-02T12:00:00Z", expires_at: "2026-11-03T12:00:00Z", source_classification: { category: "road_hazard", urgency: "high" } } });
   assert.equal(report.source, "community"); assert.equal(report.verified, false);
   assert.equal(report.sourceClassification?.urgency, "high");
-  assert.ok(report.instruction?.includes("not been independently verified"));
+  assert.ok(report.instruction?.includes("Approved by a moderator"));
 });
