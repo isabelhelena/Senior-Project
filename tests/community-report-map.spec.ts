@@ -22,5 +22,5 @@ test("approved submissions appear separately from intentional Bluesky fixtures",
   await panel.getByRole("article").getByRole("button", { name: "Show on map" }).click();
   const drawer = page.getByRole("complementary", { name: "Alert details" });
   await expect(drawer.getByText("Reviewed community submission", { exact: true })).toBeVisible();
-  await expect(drawer.getByText(/not been independently verified/)).toBeVisible();
+  await expect(drawer.getByText(/Approved by a moderator/)).toBeVisible();
 });
